@@ -5,7 +5,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 
 // 统一设置 Axios 全局基础请求地址
-axios.defaults.baseURL = 'http://118.178.233.79:8080';
+
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
